@@ -77,7 +77,10 @@ export default function App() {
             <Card {...teamMembers[2]} /> {/* Shae */}
             <Card {...teamMembers[5]} /> {/* Stan */}
           </div>
-        </div>   
+        </div>
+        <footer className="mt-20 pt-6 border-gray-300 text-center text-gray-600 text-sm">
+          created by Ibraim Gonzalez
+        </footer>   
     </div>
   )
 }
